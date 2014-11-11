@@ -1,5 +1,5 @@
 Textual representation
-----------------------
+======================
 
 A warehouse map is a text file. Each line represents one row in a map, each character represents one cell.
 
@@ -40,6 +40,8 @@ a-z, A-Z
   shelves
 
 In-memory representation
-------------------------
+========================
 
 A map is represented in Python as 2-dimentional array (either list of lists or Numpy array), indexed from 0 and from top-left corner.  For example, on the above map the dropzone has the position ``(4, 4)``.
+
+Numbers are converted from string character to actual integer value, but letters (shelves) keep stored as characters.
