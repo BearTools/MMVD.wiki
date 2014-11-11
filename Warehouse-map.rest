@@ -1,0 +1,45 @@
+Textual representation
+======================
+
+A warehouse map is a text file. Each line represents one row in a map, each character represents one cell.
+
++---+---+---+---+---+
+| → | → | → | → | ↓ |
++---+---+---+---+---+
+| ↑ | o | ↑ | o | ↓ |
++---+---+---+---+---+
+| ↑ | o | ↑ | o | ↓ |
++---+---+---+---+---+
+| ↑ | o | ↑ | o | ↓ |
++---+---+---+---+---+
+| ↑ | ↑ | ← | ← | × |
++---+---+---+---+---+
+
+Each arrow represents a one-way route. Each ``o`` represents a shelf. Cross (``×``) is a dropzone.
+
+This warehouse is represented in a text form below::
+
+  22223
+  1a1b3
+  1c1d3
+  1e1f3
+  14449
+
+So the representation is as follows:
+
+0, 5, 6, 7, 8
+  unused
+
+1, 2, 3, 4
+  Directions: ↑, →, ↓, ←
+
+9
+  a dropzone
+
+a-z, A-Z
+  shelves
+
+In-memory representation
+========================
+
+A map is represented in Python as 2-dimentional array (either list of lists or Numpy array), indexed from 0 and from top-left corner.  For example, on the above map the dropzone has the position ``(4, 4)``.
