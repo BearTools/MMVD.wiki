@@ -1,4 +1,4 @@
-To test you need (py.test)[http://pytest.org/latest/] testing suite.
+To test you need [py.test](http://pytest.org/latest/) testing suite.
 
 Running tests is as easy as invoking:
 
