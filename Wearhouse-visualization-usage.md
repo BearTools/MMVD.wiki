@@ -16,7 +16,7 @@ Below is quick guide on how to use visualization tool for wearhouse
 
     height = number of rows in array
 
-    `magazine.update(array)`
+    `magazine.update(array, robot_list)`
 
     Forces new magazine to be displayed
 
@@ -27,8 +27,6 @@ Below is quick guide on how to use visualization tool for wearhouse
    Properly closes all active handlers.  
 
 
-TODO:
-
 update function has to recive information about position (and orientation?) of robots as well as information if given robot is carying a shelf and if so which shelf (a-z, A-Z).
 
 *Format*
@@ -36,14 +34,15 @@ update function has to recive information about position (and orientation?) of r
 each robot is represented as a row in a matrix
 
 
+    robot_list =
 
-    [
+    ([
 
-    [x_pos=1], [y_pos=2], [dir=1], [shelf_name=None]
+    [x_pos=1], [y_pos=2], [dir=1], [shelf_name=None],
 
-    [x_pos=2], [y_pos=3], [dir=2],  [shelf_name="a"]
+    [x_pos=2], [y_pos=3], [dir=2], [shelf_name="a"],
 
-    ]
+    ])
 
 Robot1 is on position (1, 2) headed up and is't carrying any shelf at the moment
 
