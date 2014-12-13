@@ -28,6 +28,6 @@ you can define 3 robots all starting in the bottom-right corner of the map::
 In-memory representation
 ========================
 
-Utility function ``utils.io.read_robots_positions`` reads a file with starting positions and returns them as a list of pairs:
+Utility function ``utils.io.read_robots_positions`` reads a file with starting positions and returns them as a list of pairs::
 
     [(4, 4), (4, 4), (4, 4)]
