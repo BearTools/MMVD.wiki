@@ -37,10 +37,8 @@ each robot is represented as a row in a matrix
     robot_list =
 
     ([
-
-    [x_pos=1], [y_pos=2],
-
-    [x_pos=2], [y_pos=3],
+    [1, 2],
+    [2, 3],
     ])
 
 Robot1 is on position (1, 2) 
