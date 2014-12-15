@@ -38,13 +38,11 @@ each robot is represented as a row in a matrix
 
     ([
 
-    [x_pos=1], [y_pos=2], [dir=1], [shelf_name=None],
+    [x_pos=1], [y_pos=2],
 
-    [x_pos=2], [y_pos=3], [dir=2], [shelf_name="a"],
-
+    [x_pos=2], [y_pos=3],
     ])
 
-Robot1 is on position (1, 2) headed up and is't carrying any shelf at the moment
+Robot1 is on position (1, 2) 
 
-Robot2 is on position (2, 3) headed right and is carrying a shelf named "a"
-
+Robot2 is on position (2, 3) 
